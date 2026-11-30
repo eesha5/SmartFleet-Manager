@@ -71,4 +71,8 @@ It includes:
 - CSV export functionality
 - Customer reminder interface
 
-## Technology
+## Contributors 
+
+1. Eesha
+2. Arnav (R1zE)
+3. Kaustubh 
