@@ -1,0 +1,25 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# Excel temporary files
+~$*.xlsx
+~$*.xls
+
+# Generated outputs
+simulator_output/
+fleet_processed_report.xlsx
+Email_Dispatch_Log.xlsx
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
