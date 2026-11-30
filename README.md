@@ -71,6 +71,16 @@ It includes:
 - CSV export functionality
 - Customer reminder interface
 
+## Technology Stack
+
+| Layer | Technologies | Role in FleetIQ |
+| :--- | :--- | :--- |
+| **Data Preparation & Storage** | Microsoft Excel (`.xlsx`), CSV | Manages raw fleet datasets, data dictionaries, output workbook templates, and structured exports. |
+| **Analytics Engine** | Python, Pandas, OpenPyXL | Performs data validation, cost-per-kilometre and efficiency calculations, maintenance prioritization, anomaly detection, and workbook generation. |
+| **Data Hand-off & Integration** | Google Sheets | Bridges processed analytics output from Python into the cloud automation pipeline. |
+| **Robotic Process Automation (RPA)** | UiPath, UiPath Studio Web | Evaluates reminder eligibility, populates customer email templates, dispatches maintenance notifications, and logs delivery outcomes. |
+| **Frontend Dashboard** | HTML5, CSS3, JavaScript | Powers the interactive web interface with KPI cards, visualizations, data quality indicators, searchable/sortable tables, and CSV export. |
+
 ## Contributors 
 
 1. Eesha
